@@ -1,0 +1,1 @@
+This page describes the installation of Jupyterhub and Jupyter notebook (and all required dependencies) on a fresh Ubuntu image.
