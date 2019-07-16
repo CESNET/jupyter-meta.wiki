@@ -6,7 +6,7 @@ Installation
 =========
 [Prepare environment](Prepare-environment)
 
-[Jupyterhub and Jupyter notebook](hub-n-book)
+[Jupyterhub and Jupyter notebook](Jupyterhub-and-Jupyter-notebook)
 
 
 Markdown Formatting Example
