@@ -8,9 +8,6 @@ Detailed description at https://cloud.gitlab-pages.ics.muni.cz/documentation/qui
 4. Associate Floating IP
 5. Connect via ssh to ubuntu@floating_ip
 
-
-TODO virtual machines, image, public floating ip, link to documentation , user ubuntu
-
 Installation
 =========
 [Prepare environment](Prepare-environment)
