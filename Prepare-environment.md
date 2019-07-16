@@ -1,4 +1,4 @@
-Get packages up-to-date
+Get apt and packages up-to-date
 ```
 sudo apt update      && \
 sudo apt upgrade     && \
