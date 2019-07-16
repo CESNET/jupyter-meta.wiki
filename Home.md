@@ -1,6 +1,6 @@
 Quick overview
 =========
-virtual machines, image, public floating ip, link to documentation, user ubuntu
+TODO virtual machines, image, public floating ip, link to documentation, user ubuntu
 
 Installation
 =========
