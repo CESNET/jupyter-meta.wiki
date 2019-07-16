@@ -4,7 +4,7 @@ virtual machines, image, public floating ip, link to documentation, user ubuntu
 
 Installation
 =========
-[Prepare environment](prepareenvironment)
+[Prepare environment](Prepare-environment)
 
 [Jupyterhub and Jupyter notebook](hub-n-book)
 
