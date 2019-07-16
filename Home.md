@@ -1,6 +1,6 @@
 Quick overview
 =========
-TODO virtual machines, image, public floating ip, link to documentation, user ubuntu
+TODO virtual machines, image, public floating ip, link to documentation https://cloud.gitlab-pages.ics.muni.cz/documentation/quick-start/, user ubuntu
 
 Installation
 =========
