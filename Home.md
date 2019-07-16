@@ -4,7 +4,7 @@ Detailed description at https://cloud.gitlab-pages.ics.muni.cz/documentation/qui
 
 1. Sign in to https://dashboard.cloud.muni.cz
 2. Create Key Pair, Update Security Group
-3. Create Virtual Machine Instance with image ```ubuntu-bionicx86_64```
+3. Create Virtual Machine Instance with image ```ubuntu-bionic-x86_64```
 4. Associate Floating IP
 5. Connect via ssh to ubuntu@floating_ip
 
