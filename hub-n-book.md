@@ -1,9 +1,16 @@
 This page describes the installation of Jupyterhub and Jupyter notebook (and all required dependencies) on a fresh Ubuntu image.
 
+Get packages up-to-date
 ```
-sudo apt update  && \
-sudo apt upgrade &&
+sudo apt update      && \
+sudo apt upgrade     && \
+sudo apt autoremove  && \
+sudo apt purge       && \
+sudo apt clean       && \
+sudo rm -rf /var/lib/apt/lists/*
 ```
+
+test
 ```
 sudo apt install python3-pip python3-dev
 sudo -H pip3 install --upgrade pip
