@@ -37,3 +37,17 @@ export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
 source /opt/modules/Modules/3.2.10/init/bash
 ```
 
+```
+#%Module
+proc ModulesHelp { } {
+    puts stderr { You're on your own.         # help message for module --help
+    }
+}
+module-whatis {Description: Matlab 2015b}     # description
+set root /apps/software/MATLABR2015b          # installation folder
+conflict Matlab                               # conflicting modules for module load command
+prepend-path    PATH         $root/bin        # what to add to system PATH variable after running module load command
+prepend-path    ANY_VARIABLE any/path         # repeat command for adding more paths to other variables
+setenv          ANY_VARIABLE "$root"          # set any variable
+# Built with EasyBuild version 2.8.2
+```
