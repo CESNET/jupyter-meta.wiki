@@ -1,6 +1,6 @@
 EasyBuild requires 2 packages to work, TCL and Environment modules. TCL apperently has to be 8.5, newer 8.6 can potentially causes conflicts (haven't tested  though).
 
-Intallation
+Installation
 =============
 Complete manual on http://easybuild.readthedocs.io/en/latest/Installing-environment-modules-without-root-permissions.html#installing-env-mod-c
 
