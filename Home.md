@@ -8,6 +8,12 @@ Installation
 
 [Jupyterhub and Jupyter notebook](Jupyterhub-and-Jupyter-notebook)
 
+[Using docker files](Using-docker-files)
+
+Running Jupyterhub and Jupyter notebooks 
+=========
+
+[Local authentication](Local-authentication)
 
 Markdown Formatting Example
 =========
