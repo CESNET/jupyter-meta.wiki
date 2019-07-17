@@ -15,9 +15,7 @@ https://www.digitalocean.com/community/tutorials/how-to-set-up-jupyter-notebook-
 
 Tutorial videos
 ---------------
-https://www.youtube.com/watch?v=gSVvxOchT8Y
 
-https://www.youtube.com/watch?v=VnMSjR5IoS8
 
 Books
 -----
