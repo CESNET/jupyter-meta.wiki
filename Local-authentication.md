@@ -4,11 +4,14 @@ This page describes how to start Jupyterhub and how to log in and spawn Jupyter 
 
    ```adduser username ```
 
-2. Edit ports in ```jupyterhub_config.py```
+2. Edit ports and whitelist users in ```jupyterhub_config.py```
    
    ```
    c.JupyterHub.hub_port = 10101
    c.JupyterHub.port = 20202
+
+   c.Authenticator.whitelist = {'mal', 'zoe', 'inara', 'kaylee'}
+   c.Authenticator.admin_users = {'mal', 'zoe'}
    ```
 3. Start ```jupyterhub``` in terminal (don't forget to ```source``` the environment)
 
@@ -17,3 +20,12 @@ This page describes how to start Jupyterhub and how to log in and spawn Jupyter 
    ```127.0.0.1:20202```
 
    and log in using your Ubuntu credentials. The spawn process may take up to a minute.
+
+**Note**
+
+You can use a dummy authenticator for testing by adding following code into ```jupyterhub_config.py```
+```
+c.JupyterHub.authenticator_class = 'jupyterhub.auth.DummyAuthenticator'
+c.DummyAuthenticator.password = "some_password"
+```
+https://github.com/jupyterhub/dummyauthenticator
