@@ -19,10 +19,13 @@ If you want to run docker on a computer that has a public IP then you should (as
 
 [Mounting volumes](https://docs.docker.com/storage/volumes/) will allow you to store data outside the docker image (host system) so it will be persistent, even when you start a new image.
 
-Example Docker file
+Example Docker file using Conda
 -------------------
+**note:** This example uses ```conda``` to install the necessary software, which will probably be one option of all needed docker files in the future. Docker file consistent with ```pip```, ```snap```, ```npm```, etc. will be added later.
+ 
 Source https://hub.docker.com/r/jupyterhub/jupyterhub/dockerfile
-```
+
+```docker
 # An incomplete base Docker image for running JupyterHub
 #
 # Add your configuration to create a complete derivative Docker image.
