@@ -22,6 +22,10 @@ Running Jupyterhub and Jupyter notebooks
 
 [Local authentication](Local-authentication)
 
+[SSL authentication](SSL-authentication)
+
+[Kerberos authentication](Kerberos-authentication)
+
 [Kubernetes](Kubernetes)
 
 Others
