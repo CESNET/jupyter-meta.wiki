@@ -1,4 +1,4 @@
-This page describes how to start Jupyterhub and how to log in and spawn Jupyter notebooks using basic local authentication.
+This page describes how to start Jupyterhub and how to log in and spawn Jupyter notebooks using basic local system authentication.
 
 1. If the user does not have an account in the Ubuntu system, add them as
 
