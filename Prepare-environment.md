@@ -17,4 +17,7 @@ sudo apt-get install npm nodejs
 sudo npm install -g configurable-http-proxy
 ```
 
+Source pages
+------------
+https://www.digitalocean.com/community/tutorials/how-to-set-up-jupyter-notebook-with-python-3-on-ubuntu-18-04
 
