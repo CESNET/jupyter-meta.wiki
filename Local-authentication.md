@@ -1,6 +1,6 @@
 This page describes how to start Jupyterhub and how to log in and spawn Jupyter notebooks using basic local system authentication.
 
-1. The username that is prefered in the ```ubuntu-bionic-x86_64``` image is ```ubuntu```, but if the user does not have an account in the Ubuntu system, add them as
+1. The username that is prefered in the ```ubuntu-bionic-x86_64``` image is ```ubuntu```, but if the user does not have an account there, add them as
 
    ```adduser username ```
 
