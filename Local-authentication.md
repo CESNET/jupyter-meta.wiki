@@ -22,6 +22,14 @@ This page describes how to start Jupyterhub and how to log in and spawn Jupyter 
 
    and log in using your Ubuntu credentials. The spawn process may take up to a minute.
 
+   **note:** User ```ubuntu``` has an unknown password, so set the password yourself with following commands
+             ```
+             sudo su
+             passwd ubuntu
+             [...set your prefered password...]
+             sudo su ubuntu
+             ```
+
 **Note**
 
 You can use a dummy authenticator for testing by adding following code into ```jupyterhub_config.py```
