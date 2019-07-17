@@ -10,7 +10,7 @@ This page describes how to start Jupyterhub and how to log in and spawn Jupyter 
    c.JupyterHub.hub_port = 10101
    c.JupyterHub.port = 20202
    ```
-3. Start ```jupyterhub``` in terminal (don't forget to ```source``` the environment
+3. Start ```jupyterhub``` in terminal (don't forget to ```source``` the environment)
 
 4. Spawn Jupyter notebook in a browser by opening ```jupyterhub_ip:port```
 
