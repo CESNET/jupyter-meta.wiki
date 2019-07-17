@@ -21,8 +21,9 @@ https://medium.com/hi-optimus/how-install-optimus-and-jupyterhub-on-digital-ocea
 
 https://github.com/pupster90/io_Hub_Setup
 
+https://zonca.github.io/2016/04/jupyterhub-sdsc-cloud.html
 
-
+https://github.com/jupyterhub/jupyterhub/wiki/Run-jupyterhub-as-a-system-service
 
 
 Tutorial videos
