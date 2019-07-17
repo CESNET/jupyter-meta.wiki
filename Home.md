@@ -26,7 +26,7 @@ Running Jupyterhub and Jupyter notebooks
 
 Others
 =========
-[Fixing a minor -h bug](Fixing-a-minor-help-bug)
+[Fixing a minor -h bug in Jupyterhub](Fixing-a-minor-help-bug)
 
 Markdown Formatting Example
 =========
