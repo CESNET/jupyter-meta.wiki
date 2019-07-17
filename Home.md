@@ -14,7 +14,7 @@ Installation
 
 [Jupyterhub and Jupyter notebook](Jupyterhub-and-Jupyter-notebook)
 
-[Using docker files](Using-docker-files)
+[Using Docker](Using-Docker)
 
 Running Jupyterhub and Jupyter notebooks 
 =========
