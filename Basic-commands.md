@@ -1,8 +1,13 @@
 This is a set of basic Jupyter commands that are needed in order to set it up properly.
 
-Always load the environment before working with Jupyter
+To display all command line options that are available for configuration
+```
+jupyterhub --help-all
 ```
 
+Always load the environment before working with Jupyter
+```
+source jupyter_project/bin/activate
 ```
 
 Generate default config file
