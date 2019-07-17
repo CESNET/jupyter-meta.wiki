@@ -1,0 +1,16 @@
+This page describes how to secure Jupyterhub with SSL authentication.
+
+Generate a key and a certificate
+```
+sudo mkdir /etc/jupyterhub/ssl
+sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/jupyterhub/ssl/jupyterhub.key -out /etc/jupyterhub/ssl/jupyterhub.crt
+```
+
+Start Jupyterhub with SSL authentication
+```
+
+```
+
+Source pages
+------------
+https://zonca.github.io/2016/04/jupyterhub-sdsc-cloud.html
