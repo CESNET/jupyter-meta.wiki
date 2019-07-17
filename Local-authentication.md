@@ -10,8 +10,9 @@ This page describes how to start Jupyterhub and how to log in and spawn Jupyter 
    c.JupyterHub.hub_port = 10101
    c.JupyterHub.port = 20202
 
-   c.Authenticator.whitelist = {'mal', 'zoe', 'inara', 'kaylee'}
-   c.Authenticator.admin_users = {'mal', 'zoe'}
+   c.Authenticator.admin_users = {'ubuntu', 'root'}
+   c.Authenticator.whitelist = {'ubuntu', 'root'} #technically not necessary to whitelist admin users
+
    ```
 3. Start ```jupyterhub``` in terminal (don't forget to ```source``` the environment)
 
