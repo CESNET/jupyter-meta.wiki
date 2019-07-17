@@ -22,6 +22,8 @@ Running Jupyterhub and Jupyter notebooks
 
 [Local authentication](Local-authentication)
 
+[Kubernetes](Kubernetes)
+
 Others
 =========
 [Fixing a minor -h bug](Fixing-a-minor-help-bug)
