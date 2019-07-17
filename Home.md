@@ -22,6 +22,10 @@ Running Jupyterhub and Jupyter notebooks
 
 [Local authentication](Local-authentication)
 
+Others
+=========
+[Fixing a minor -h bug](Fixing-a-minor-help-bug)
+
 Markdown Formatting Example
 =========
 [Formatting example](tcl-and-end)  
