@@ -25,6 +25,7 @@ https://zonca.github.io/2016/04/jupyterhub-sdsc-cloud.html
 
 https://github.com/jupyterhub/jupyterhub/wiki/Run-jupyterhub-as-a-system-service
 
+https://jupyterhub.readthedocs.io/en/0.7.2/getting-started.html
 
 Tutorial videos
 ---------------
