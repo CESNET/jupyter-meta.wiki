@@ -28,6 +28,8 @@ https://hub.docker.com/
 
 https://github.com/jupyterhub/jupyterhub-deploy-docker
 
+https://github.com/bgruening/docker-jupyter-notebook/blob/master/Dockerfile
+
 Books
 -----
 _Docker in Action_ (Jeff Nickoloff, ISBN 9781633430235, also as e-book)
