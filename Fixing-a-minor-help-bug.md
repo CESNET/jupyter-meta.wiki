@@ -8,7 +8,7 @@ Just noting that this happens even when installing JupyterHub in a fresh virtual
 In file ```jupyter_project/lib/python3.6/site-packages/jupyterhub/app.py``` fix 2 parts:
 1. Remove ```loop.add_callback(self.launch_instance_async, argv)```
    and instead add ```task = asyncio.ensure_future(self.launch_instance_async(argv))```
-2. Add lines of code
+2. Add if condition
    ```
    finally:
      if task.done():
