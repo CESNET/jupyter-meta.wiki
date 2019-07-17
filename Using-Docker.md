@@ -88,6 +88,9 @@ LABEL org.jupyter.service="jupyterhub"
 CMD ["jupyterhub"]
 ```
 
+Docker machine
+--------------
+TODO
 
 Source pages
 ------------
