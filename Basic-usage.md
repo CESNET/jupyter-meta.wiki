@@ -40,6 +40,9 @@ https://jupyterhub.readthedocs.io/en/0.7.2/getting-started.html
 
 Tutorial videos
 ---------------
+https://www.youtube.com/watch?v=gSVvxOchT8Y
+
+https://www.youtube.com/watch?v=VnMSjR5IoS8
 
 Books
 -----
