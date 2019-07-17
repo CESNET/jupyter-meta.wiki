@@ -11,6 +11,8 @@ Start Jupyterhub with SSL authentication
 jupyterhub --ssl-key /etc/jupyterhub/ssl/jupyterhub.key --ssl-cert /etc/jupyterhub/ssl/jupyterhub.crt
 ```
 
+Spawn Jupyter notebook in a browser as ```https://jupyterhub_ip:port```
+
 Source pages
 ------------
 https://zonca.github.io/2016/04/jupyterhub-sdsc-cloud.html
