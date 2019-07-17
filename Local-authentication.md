@@ -1,4 +1,19 @@
 This page describes how to start Jupyterhub and how to log in and spawn Jupyter notebooks using basic local authentication.
 
-1. If the user is not in the Ubuntu system, add them as
-   ```adduser _username_ ```
+1. If the user does not have an account in the Ubuntu system, add them as
+
+   ```adduser username ```
+
+2. Edit ports in ```jupyterhub_config.py```
+   
+   ```
+   c.JupyterHub.hub_port = 10101
+   c.JupyterHub.port = 20202
+   ```
+3. Start ```jupyterhub``` in terminal (don't forget to ```source``` the environment
+
+4. Spawn Jupyter notebook in a browser by opening ```jupyterhub_ip:port```
+
+   ```127.0.0.1:20202```
+
+   and log in using your Ubuntu credentials. The spawn process may take up to a minute.
