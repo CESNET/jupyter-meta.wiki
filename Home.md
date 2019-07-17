@@ -18,7 +18,7 @@ Installation
 
 Running Jupyterhub and Jupyter notebooks 
 =========
-[Basic commands](Basic-commands)
+[Basic usage](Basic-commands)
 
 [Local authentication](Local-authentication)
 
