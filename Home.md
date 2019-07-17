@@ -18,7 +18,7 @@ Installation
 
 Running Jupyterhub and Jupyter notebooks 
 =========
-
+[Basic commands](Basic-commands)
 [Local authentication](Local-authentication)
 
 Markdown Formatting Example
