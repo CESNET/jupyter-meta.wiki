@@ -94,7 +94,7 @@ TODO
 
 Source pages
 ------------
-https://docs.docker.com/ (outstanding tutorial)
+https://docs.docker.com/get-started/ (outstanding tutorial)
 
 https://jupyterhub.readthedocs.io/en/stable/quickstart-docker.html#alternate-installation-using-docker
 
