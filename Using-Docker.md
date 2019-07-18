@@ -108,4 +108,4 @@ Books
 -----
 _Docker in Action_ (Jeff Nickoloff, ISBN 9781633430235, also as e-book)
 
-_Docker in Practice_ (Ian Miell and Aidan Hobson Sayers, ISBN 9781617292729, also as e-book]
+_Docker in Practice_ (Ian Miell and Aidan Hobson Sayers, ISBN 9781617292729, also as e-book)
