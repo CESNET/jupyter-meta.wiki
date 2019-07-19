@@ -26,6 +26,8 @@ Running Jupyterhub and Jupyter notebooks
 
 [Kerberos authentication](Kerberos-authentication)
 
+[Spawners](Spawners)
+
 [Kubernetes](Kubernetes)
 
 Others
