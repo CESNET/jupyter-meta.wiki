@@ -21,7 +21,7 @@ If you want to run docker on a computer that has a public IP then you should (as
 
 Docker Key Components
 ----------------------------------------------------------------
-Diagram of docker key components and how it works together. The differences in our case are the authenticator
+Diagram of docker key components and how it works together. The differences in our case are the authenticator, we use Kerberos, and the spawner, we use BatchSpawner and DockerSpawner.
 
 Source https://github.com/jupyterhub/jupyterhub-deploy-docker
 
