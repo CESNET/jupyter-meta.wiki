@@ -19,6 +19,14 @@ If you want to run docker on a computer that has a public IP then you should (as
 
 [Mounting volumes](https://docs.docker.com/storage/volumes/) will allow you to store data outside the docker image (host system) so it will be persistent, even when you start a new image.
 
+Docker Key Components
+----------------------------------------------------------------
+Diagram of docker key components and how it works together. The differences in our case are the authenticator
+
+Source https://github.com/jupyterhub/jupyterhub-deploy-docker
+
+![jupyterhub-docker](https://user-images.githubusercontent.com/30599623/61516244-dd3f1200-aa04-11e9-9421-5594485b4aef.png)
+
 Example Docker file using Conda
 -------------------
 **note:** This example uses ```conda``` to install the necessary software, which will probably be one option of all needed docker files in the future. Docker file consistent with ```pip```, ```snap```, ```npm```, etc. will be added later.
