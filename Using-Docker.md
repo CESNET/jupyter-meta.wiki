@@ -96,6 +96,44 @@ LABEL org.jupyter.service="jupyterhub"
 CMD ["jupyterhub"]
 ```
 
+Docker file using pip and snap
+```
+FROM ubuntu:18.04
+LABEL maintainer="Jupyter Project <jupyter@googlegroups.com>"
+
+# install nodejs, utf8 locale, set CDN because default httpredir is unreliable
+ENV DEBIAN_FRONTEND noninteractive
+RUN apt update      && \
+    apt upgrade     && \
+    apt autoremove  && \
+    apt purge       && \
+    apt clean       && \
+    rm -rf /var/lib/apt/lists/*
+ENV LANG C.UTF-8
+
+# install Python + NodeJS + virtualenv
+RUN apt install python3-pip python3-dev \
+    pip3 install --upgrade pip \
+    pip3 install virtualenv \
+    apt-get install npm nodejs \
+    npm install -g configurable-http-proxy
+
+ADD . /src/jupyterhub
+WORKDIR /src/jupyterhub
+
+RUN pip install . && \
+    rm -rf $PWD ~/.cache ~/.npm
+
+RUN mkdir -p /srv/jupyterhub/
+WORKDIR /srv/jupyterhub/
+EXPOSE 8000
+EXPOSE 20202
+
+LABEL org.jupyter.service="jupyterhub"
+
+CMD ["jupyterhub"]
+```
+
 Docker machine
 --------------
 TODO
