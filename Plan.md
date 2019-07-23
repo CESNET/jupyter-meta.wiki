@@ -1,5 +1,5 @@
 Jupyterhub – docker+kubernetes
-- ansible - software provisioning, configuration management, and application-deployment too
+- ansible - software provisioning, configuration management, and application-deployment tool
 - add jupyter core https://github.com/pupster90/io_Hub_Setup/blob/master/Start_io_Hub.sh
 - authenticator - github, kerberos
 
