@@ -4,6 +4,7 @@ Understand Kubernetes and its relation to Docker, how kubernetes manages docker 
 
 Jupyterhub – docker+kubernetes
 - ansible - software provisioning, configuration management, and application-deployment tool
+  - playbook documentation https://docs.ansible.com/ansible/latest/user_guide/playbooks_intro.html
 - add jupyter core https://github.com/pupster90/io_Hub_Setup/blob/master/Start_io_Hub.sh
 - authenticator - github, kerberos
 
