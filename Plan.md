@@ -2,6 +2,8 @@ The primary objective is to finish Docker files, set up docker containers ("mach
 
 Understand Kubernetes and its relation to Docker, how kubernetes manages docker containers across multiple machines. Kubernetes is an open source container orchestration platform, allowing large numbers of containers to work together in harmony, reducing operational burden. It helps with things like. Compare kubernetes and docker swarm in its ability to manage multiple containers. The Docker engine itself is responsible for running the actual container image built by running ‘docker build’. Higher level concepts such as service-discovery, loadbalancing and network policies are handled by Kubernetes as well.
 
+Additionally understand batchspawner and its connection to PBS, adding additional cores to jupyterhub, kerberos authentication to jupyterhub, ansible playbooks, minikube.
+
 Jupyterhub – docker+kubernetes
 - ansible - software provisioning, configuration management, and application-deployment tool
   - playbook documentation https://docs.ansible.com/ansible/latest/user_guide/playbooks_intro.html
