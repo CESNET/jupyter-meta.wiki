@@ -1,6 +1,6 @@
 The primary objective is to finish Docker files, set up docker containers ("machine independent software packaging with libraries and dependencies with little overhead") and make sure it works on fresh ubuntu virtual machine. Also understand Swarm cluster and docker machine. Run one VM master container and up to 4 notebook containers and set up NAT ssh access. Deploy docker app.
 
-Understand Kubernetes and its relation to Docker. Install Kubernetes with helm
+Understand Kubernetes and its relation to Docker, how kubernetes manages docker containers across multiple machines. Kubernetes is an open source container orchestration platform, allowing large numbers of containers to work together in harmony, reducing operational burden. It helps with things like. Compare kubernetes and docker swarm in its ability to manage multiple containers. Install Kubernetes with helm.
 
 
 Jupyterhub – docker+kubernetes
