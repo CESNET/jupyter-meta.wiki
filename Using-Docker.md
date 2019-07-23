@@ -97,6 +97,7 @@ CMD ["jupyterhub"]
 ```
 
 Docker file using pip and snap
+------------------------------
 ```
 FROM ubuntu:18.04
 LABEL maintainer="Jupyter Project <jupyter@googlegroups.com>"
