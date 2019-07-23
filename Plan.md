@@ -11,10 +11,10 @@ Docker – finish docker files with the same instruction, starting in docker con
 - requirements.txt
 
 
-Kubernetes – containers over virtual machines, working over the operating system core
+Kubernetes – containers over virtual machines, working over the operating system core https://zero-to-jupyterhub.readthedocs.io/en/latest/
 - lightweight virtual machines
-- minikube
-- helm
+- minikube https://kubernetes.io/docs/setup/learning-environment/minikube/
+- helm https://zero-to-jupyterhub.readthedocs.io/en/latest/setup-helm.html
 
 Batchspawner – use it to spawn instances through PBS
 - environment transfer
