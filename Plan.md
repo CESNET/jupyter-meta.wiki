@@ -4,6 +4,9 @@ Understand Kubernetes and its relation to Docker, how kubernetes manages docker 
 
 Additionally understand batchspawner and its connection to PBS, adding additional cores to jupyterhub, kerberos authentication to jupyterhub, ansible playbooks, minikube.
 
+Summarizing bullet notes
+------------------------
+
 Jupyterhub – docker+kubernetes
 - ansible - software provisioning, configuration management, and application-deployment tool
   - playbook documentation https://docs.ansible.com/ansible/latest/user_guide/playbooks_intro.html
