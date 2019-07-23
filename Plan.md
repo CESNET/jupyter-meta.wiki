@@ -1,5 +1,5 @@
 Jupyterhub – docker+kubernetes
-- ansible
+- ansible - software provisioning, configuration management, and application-deployment too
 - add jupyter core
 - authenticator
 
@@ -7,7 +7,7 @@ Jupyterhub – docker+kubernetes
 Docker – finish docker files with the same instruction, starting in docker containers
 - dockerspawner – use to spawn instances
 - docker machine – combination of docker engine and virtual machine management
-- kerberos identifikace
+- kerberos identifikace -panosc
 - requirements.txt
 
 
