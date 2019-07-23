@@ -1,3 +1,8 @@
+The primary objective is to finish Docker files, set up docker containers ("machine independent software packaging with libraries and dependencies with little overhead") and make sure it works on fresh ubuntu virtual machine. Also understand Swarm cluster and docker machine. Run one VM master container and up to 4 notebook containers and set up NAT ssh access. Deploy docker app.
+
+Understand Kubernetes and its relation to Docker. Install Kubernetes with helm
+
+
 Jupyterhub – docker+kubernetes
 - ansible - software provisioning, configuration management, and application-deployment tool
 - add jupyter core https://github.com/pupster90/io_Hub_Setup/blob/master/Start_io_Hub.sh
