@@ -18,6 +18,7 @@ Docker – finish docker files with the same instruction, starting in docker con
 - dockerspawner – use to spawn instances
 - docker machine – combination of docker engine and virtual machine management
 - kerberos identification - panosc (EGI) https://github.com/panosc-eu/panosc/wiki
+  - **PAM-krb5** && **krb5.conf**
 - requirements.txt
 
 
