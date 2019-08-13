@@ -9,6 +9,8 @@ curl -LO https://storage.googleapis.com/kubernetes-release/release/$(curl -s htt
 ```
 
 Minikube (https://kubernetes.io/docs/tasks/tools/install-minikube/#install-minikube)
+
+note: fixed `v0.30.0` to `latest`
 ```
-curl -Lo minikube https://storage.googleapis.com/minikube/releases/**latest**/minikube-linux-amd64 && chmod +x minikube && sudo cp minikube /usr/local/bin/ && rm minikube
+curl -Lo minikube https://storage.googleapis.com/minikube/releases/latest/minikube-linux-amd64 && chmod +x minikube && sudo cp minikube /usr/local/bin/ && rm minikube
 ```
