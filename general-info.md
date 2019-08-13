@@ -7,7 +7,7 @@ Applies for all three courses:
 * Supervisor Ondřej Sika (ondrej@ondrejsika.com)
 
 
-Courses:
+
 **1. Workshop základů práce s Dockerem (Introduction to Docker workshop)**
   * Date: Aug 5, 2019, 9:30-16:30 
   * Price 11600Kč + DPH together with the advanced Docker workshop 2.
