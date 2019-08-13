@@ -46,3 +46,8 @@ Verify
 ```
 sudo docker run hello-world
 ```
+
+**Alternative installation from .deb package**: Go to https://download.docker.com/linux/ubuntu/dists/, choose your Ubuntu version, browse to `pool/stable/`, choose amd64 and download the `.deb` file. Install Docker Engine
+```
+sudo dpkg -i /path/to/package.deb
+```
