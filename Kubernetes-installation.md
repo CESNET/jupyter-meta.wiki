@@ -15,14 +15,24 @@ note: fixed `v0.30.0` to `latest`
 curl -Lo minikube https://storage.googleapis.com/minikube/releases/latest/minikube-linux-amd64 && chmod +x minikube && sudo cp minikube /usr/local/bin/ && rm minikube
 ```
 
-Bash Completion
+bash completion...
 ```
 source <(kubectl completion bash)
 source <(minikube completion bash)
 ```
 
-Or save to `.bashrc`
+...or save to `.bashrc`
 ```
 echo "source <(kubectl completion bash)" >> ~/.bashrc
 echo "source <(minikube completion bash)" >> ~/.bashrc
+```
+
+**Helm** (https://github.com/helm/helm/blob/master/docs/install.md)
+```
+curl https://raw.githubusercontent.com/helm/helm/master/scripts/get | bash
+```
+
+bash completion
+```
+source <(helm completion bash)
 ```
