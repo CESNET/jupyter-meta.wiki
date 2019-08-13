@@ -1,4 +1,4 @@
-In August 2019 I attended 3 courses prepared by the _Internet Info_ company focusing on effective work with Docker and Kubernetes.
+In August 2019 I attended 3 courses prepared by the _Internet Info_ company focusing on Docker and Kubernetes.
 
 Applies for all three courses:
 * The contact person is Pavla Hettnerová (e-mail: pavla.hettnerova@iinfo.cz tel: 778 412 840)
