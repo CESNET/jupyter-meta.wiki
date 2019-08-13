@@ -30,6 +30,9 @@ Running Jupyterhub and Jupyter notebooks
 
 [Kubernetes](Kubernetes)
 
+Docker and Kubernetes training (Aug 5th - 9th, 2019, Prague)
+=========
+
 Others
 =========
 [Fixing a minor -h bug in Jupyterhub](Fixing-a-minor-help-bug-in-Jupyterhub)
