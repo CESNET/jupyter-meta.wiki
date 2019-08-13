@@ -1,12 +1,12 @@
 This page contains all information and data received during the Docker training.
 
-Docker installation...
-------------------------
+Docker installation
+-------------------
 ```
 https://ondrej-sika.cz/docker/instalace/
 ```
 
-...for Ubuntu the Community edition (CE) is enough, no need to go Enterprise (EE)
+For Ubuntu the Community edition (CE) is enough, no need to go Enterprise (EE)
 ```
 https://docs.docker.com/install/linux/docker-ce/ubuntu/
 ```
