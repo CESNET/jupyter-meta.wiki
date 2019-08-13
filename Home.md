@@ -37,7 +37,7 @@ Docker and Kubernetes training (Aug 5th - 9th, 2019, Prague)
 
 [Docker](Docker)
 
-[Kubernetes](Kubernetes)
+[Kubernetes](Kubernetes-Training)
 
 
 
