@@ -32,7 +32,6 @@ Running Jupyterhub and Jupyter notebooks
 
 Docker and Kubernetes training (Aug 5th - 9th, 2019, Prague)
 =========
-[General info](general-info)
 [General info](General-info)
 
 
