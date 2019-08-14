@@ -30,10 +30,18 @@ https://github.com/ondrejsika/gitlab-ci-docker-compose-traefik--example
 Jinak zajimave repozitare jsem sepsal sem (list of interesting repositories)
 https://ondrej-sika.cz/repozitare/
 
-**Notes**
+How to code
+12factor.net
+
+The Cloud Native Computing Foundation
+cncf.io - konsorcium
+
+Docker and Kubernetes code editor
+vscode https://github.com/microsoft/vscode
+
+**Notes for docker**
 - host can see inside containers, but not the other way around (processes, kill,...)
 - docker runs either under root or under the group docker
-- cncf.io - konsorcium (The Cloud Native Computing Foundation)
 - `docker help run`
 
   `docker help help`
@@ -45,6 +53,21 @@ https://ondrej-sika.cz/repozitare/
   `docker system prune -h`
 
 - `docker run image command args` (`-d` on background)
+- entry point? `/`?
+- `docker run -ti debian` - interactive bach from container (ctrl+c to end)
+- `docker start -a hash` - persistent data in /var/lib/docker/volumes
+- `docker run --ipc=container_id` - file sharing between containers
 
-
+**Notes for dockerfiles**
+- FROM system (hub.docker.com)
+- RUN bash -c "command"
+- apt install no recommends packages - RUN bash -c 'special_command'
+- docker build -t tag:name
+- .dockerignore
+- COPY . .
+- LAYERS!!! &&
+- RUN rm -rf /var/lib/apt /var/cache
+- Speed up - COPY requirements.txt . (does not go through them again)
+           - COPY . .
+           - the most expensive commands should be on top of a dockerfile (apt)
 
