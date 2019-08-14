@@ -7,7 +7,7 @@ Installation on Ubuntu
 Slide presentations
 `sika.link/docker`
 
-Docker examples repository
+**Docker examples repository**
 https://github.com/ondrejsika/docker-training-examples
 
 Traefik Let's Encrypt 
