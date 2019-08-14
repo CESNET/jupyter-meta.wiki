@@ -70,4 +70,19 @@ vscode https://github.com/microsoft/vscode
 - Speed up - COPY requirements.txt . (does not go through them again)
            - COPY . .
            - the most expensive commands should be on top of a dockerfile (apt)
+- faster build - export DOCKER_BUILDKIT=1
 
+**Notes for docker composer**
+- YAML - learnxinyminutes.com
+- compose file - docs.docker.com
+- docker-compose.yml mandatory
+- docker-compose config - shows how he run it
+- COMMAND: bash -c '...'
+- proxy - traefik (instead of apache and enginx)
+- NIP.IO - DNS for ip
+- multiple compose files with -f
+
+**Notes for docker machine**
+- it is docker in virtual machine
+- tlk.io/docker
+- docker-machine ssh name
