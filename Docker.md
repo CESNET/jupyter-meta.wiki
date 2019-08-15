@@ -5,7 +5,7 @@ Installation on Ubuntu
 [Docker installation](Docker-installation)
 
 Slide presentations
-`sika.link/docker` on here in repo [Docker Introduction.pdf](https://github.com/CESNET/jupyter-meta/blob/master/TrainingDockerKubernetes2019/Presentations/Docker%20Introduction.pdf) and [Docker Advanced.pdf](jupyter-meta/TrainingDockerKubernetes2019/Presentations/Compose%2C Machine %26 CI.pdf)
+`sika.link/docker` on here in repo [Docker Introduction.pdf](https://github.com/CESNET/jupyter-meta/blob/master/TrainingDockerKubernetes2019/Presentations/Docker%20Introduction.pdf) and [Docker Advanced.pdf](jupyter-meta/TrainingDockerKubernetes2019/Presentations/Compose%2CMachine%26CI.pdf)
 
 **Docker examples repository**
 https://github.com/ondrejsika/docker-training-examples
