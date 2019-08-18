@@ -39,7 +39,7 @@ Docker and Kubernetes training (Aug 5th - 9th, 2019, Prague)
 
 [Kubernetes](Kubernetes-Training)
 
-
+projednat: druhy monitor (display port daisy chain), hdmi-to-dvi (gpu z pocitace), ansible skoleni 18.9. (ale 17-19 je vyjezd), zidle a sestiuhelnikovy L klic, linux days v rijnu
 
 Others
 =========
