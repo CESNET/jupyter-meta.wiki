@@ -135,10 +135,6 @@ LABEL org.jupyter.service="jupyterhub"
 CMD ["jupyterhub"]
 ```
 
-Docker machine
---------------
-TODO
-
 Source pages
 ------------
 https://docs.docker.com/get-started/ (outstanding tutorial)
