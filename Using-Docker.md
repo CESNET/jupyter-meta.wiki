@@ -17,6 +17,23 @@ docker run -d -p 8000:8000 --name jupyterhub jupyterhub/jupyterhub jupyterhub
 
 If you want to run docker on a computer that has a public IP then you should (as in MUST) **secure it with ssl** by adding ssl options to your docker configuration or using a **ssl enabled proxy**.
 
+Opening up the proper port on the server where the containers run and communicate with the outside world.
+
+Open port 80
+```
+sudo iptables -A INPUT -p tcp -m state --state NEW -m tcp --dport 80 -j ACCEPT
+```
+
+But before you must delete the previous rejecting rule
+```
+sudo iptables -D FORWARD -j REJECT --reject-with icmp-host-prohibited
+```
+
+and in the end add it back
+```
+sudo iptables -A FORWARD -j REJECT --reject-with icmp-host-prohibited
+```
+
 [Mounting volumes](https://docs.docker.com/storage/volumes/) will allow you to store data outside the docker image (host system) so it will be persistent, even when you start a new image.
 
 Docker Key Components
