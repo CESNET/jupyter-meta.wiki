@@ -34,6 +34,11 @@ and in the end add it back
 sudo iptables -A FORWARD -j REJECT --reject-with icmp-host-prohibited
 ```
 
+Allow all tcp connections on port 80
+```
+sudo ufw allow 80/tcp
+```
+
 [Mounting volumes](https://docs.docker.com/storage/volumes/) will allow you to store data outside the docker image (host system) so it will be persistent, even when you start a new image.
 
 Docker Key Components
