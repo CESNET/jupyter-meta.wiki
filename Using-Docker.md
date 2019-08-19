@@ -163,6 +163,8 @@ https://docs.docker.com/get-started/ (outstanding tutorial)
 
 https://docs.docker.com/engine/reference/run/#network-settings
 
+https://docs.docker.com/v17.09/engine/userguide/networking/
+
 https://jupyterhub.readthedocs.io/en/stable/quickstart-docker.html#alternate-installation-using-docker
 
 https://hub.docker.com/
