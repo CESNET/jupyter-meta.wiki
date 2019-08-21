@@ -19,7 +19,10 @@ If you want to run docker on a computer that has a public IP then you should (as
 
 Opening up the proper port on the server where the containers run and communicate with the outside world.
 
-Open port 80
+Open port 80 in OpenStack
+`Project->Network->Security groups`. There should be one default security group if you followed the manual for creating OpenStack VMs properly, so click the right rule manageament button and add a HTTP rule.
+
+Open port 80 in `iptables`
 ```
 sudo iptables -A INPUT -p tcp -m state --state NEW -m tcp --dport 80 -j ACCEPT
 ```
