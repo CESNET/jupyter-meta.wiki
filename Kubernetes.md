@@ -26,7 +26,7 @@ spec:
       - name: minimal-notebook
         image: jupyter/minimal-notebook:latest
         ports:
-        - containerPort: 8888
+        - containerPort: 80
 ```
 
 Apply
@@ -39,6 +39,113 @@ Logs with UI token
 kubectl logs -n jupyter jupyter-notebook-57757bf84d-rwl7m
 ```
 
+Test on localhost
+```
+kubectl port-forward jupyter-notebook-57757bf84d-rwl7m 80:80 -n jupyter
+```
+```
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: jupyter-notebook
+  labels:
+    app: jupyter-notebook
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: jupyter-notebook
+  template:
+    metadata:
+      labels:
+        app: jupyter-notebook
+    spec:
+      containers:
+      - name: minimal-notebook
+        image: jupyter/minimal-notebook:latest
+        ports:
+        - containerPort: 8888
+        command: ["start-notebook.sh"]
+        args: ["--NotebookApp.token=''"]
+---
+kind: Service
+apiVersion: v1
+metadata:
+  name: jupyter-notebook
+spec:
+  type: NodePort
+  selector:
+    app: jupyter-notebook
+  ports:
+  - protocol: TCP
+    nodePort: 30040
+    port: 8888
+    targetPort: 8888
+```
+
+Exposing cluster to public
+```
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: jupyter-notebook
+  labels:
+    app: jupyter-notebook
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: jupyter-notebook
+  template:
+    metadata:
+      labels:
+        app: jupyter-notebook
+    spec:
+      containers:
+      - name: minimal-notebook
+        image: jupyter/minimal-notebook:latest
+        ports:
+        - containerPort: 8888
+        command: ["start-notebook.sh"]
+        args: ["--NotebookApp.token=''"]
+---
+kind: Service
+apiVersion: v1
+metadata:
+  name: jupyter-notebook
+spec:
+  type: NodePort
+  selector:
+    app: jupyter-notebook
+  ports:
+  - protocol: TCP
+    nodePort: 30040
+    port: 8888
+    targetPort: 8888
+---
+apiVersion: extensions/v1beta1
+kind: Ingress
+metadata:
+  name: jupyter-notebook
+  namespace:
+  annotations:
+    kubernetes.io/tls-acme: "true"
+    kubernetes.io/ingress.class: "nginx"
+spec:
+  rules:
+  - host: yourhost.yourdomain.com
+    http:
+      paths:
+      - path: /
+        backend:
+          serviceName: jupyter-notebook
+          servicePort: 8888
+  tls:
+  - secretName: jupyter-notebook-tls
+    hosts:
+      - yourhost.yourdomain.com
+```
+
 Source pages
 ------------
 https://zero-to-jupyterhub.readthedocs.io/en/latest/
@@ -46,6 +153,8 @@ https://zero-to-jupyterhub.readthedocs.io/en/latest/
 https://tsi-ccdoc.readthedocs.io/en/master/
 
 https://developers.caffeina.com/a-kubernetes-cluster-on-virtualbox-20d64666a678
+
+https://cwienczek.com/2018/05/jupyter-on-kubernetes-the-easy-way/
 
 Slack message
 -------------
