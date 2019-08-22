@@ -29,6 +29,15 @@ spec:
         - containerPort: 8888
 ```
 
+Apply
+```
+kubectl apply -f jupyter.yaml --namespace jupyter
+```
+
+Logs with UI token
+```
+kubectl logs -n jupyter jupyter-notebook-57757bf84d-rwl7m
+```
 
 Source pages
 ------------
