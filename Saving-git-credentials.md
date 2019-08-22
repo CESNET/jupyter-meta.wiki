@@ -1,10 +1,10 @@
-Run
+In the git folder run
 ```
 git config credential.helper store
 ```
-and fill in username and password for this git site
+and fill in your username and password for the git site
 
-and
+and test with
 ```
 git pull
 ```
