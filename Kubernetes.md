@@ -5,6 +5,7 @@ Minikube
 --------
 Simple deyployment .yml
 
+```
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -26,6 +27,8 @@ spec:
         image: jupyter/minimal-notebook:latest
         ports:
         - containerPort: 8888
+```
+
 
 Source pages
 ------------
