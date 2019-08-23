@@ -17,7 +17,7 @@ docker run -d -p 80:80 --name jupyterhub jupyterhub/jupyterhub jupyterhub
 
 If you want to run docker on a computer that has a public IP then you should (as in MUST) **secure it with ssl** by adding ssl options to your docker configuration or using a **ssl enabled proxy**.
 
-Opening up the proper port on the server where the containers run and communicate with the outside world.
+It is necessary to open up the proper port on the server where the containers run and communicate with the outside world.
 
 Open port 80 in OpenStack
 `Project->Network->Security groups`. There should be one `default` security group if you followed the manual for creating OpenStack VMs properly, so click the right rule management button and add a HTTP rule.
