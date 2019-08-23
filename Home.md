@@ -16,6 +16,8 @@ Installation
 
 [Using Docker](Using-Docker)
 
+[Kubernetes](Kubernetes-installation)
+
 Running Jupyterhub and Jupyter notebooks 
 =========
 [Basic usage](Basic-usage)
