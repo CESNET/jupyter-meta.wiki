@@ -9,7 +9,7 @@ Or simple installation using `snap`, which currently (Aug 2019) installs version
 sudo snap install docker
 ```
 
-The main docker file in ```Docker Hub``` database
+The main jupyterhub file in ```Docker Hub``` database
 ```
 https://hub.docker.com/r/jupyterhub/jupyterhub
 ```
