@@ -1,4 +1,4 @@
-This page describes how to use Jupyter with Kubernetes.
+This page describes how to use Jupyterhub with Kubernetes.
 
 
 Minikube
