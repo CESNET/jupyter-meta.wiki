@@ -1,6 +1,7 @@
 This page shows how to work with Jupyterhub using Docker.
 
 The installation of the newest version of Docker (preferable)
+
 [Docker installation](Docker-installation)
 
 Or simple installation using `snap`, which currently (Aug 2019) installs version _18.06-ce_
