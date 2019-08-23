@@ -10,9 +10,9 @@ The main docker file in ```Docker Hub``` database
 https://hub.docker.com/r/jupyterhub/jupyterhub
 ```
 
-The JupyterHub docker image can be started with the following command. This command will create a container named ```jupyterhub``` that you can stop and resume with ```docker stop``` and ```docker start``` respectively.
+The JupyterHub docker image can be started with the following command. This command will create a container named ```jupyterhub``` that you can stop and resume with ```docker stop``` and ```docker start``` respectively. The container communicates through port 80 (the second 80 after `-p`) which is bound to port 80 on the host (the first 80 after `-p`)
 ```
-docker run -d -p 8000:8000 --name jupyterhub jupyterhub/jupyterhub jupyterhub
+docker run -d -p 80:80 --name jupyterhub jupyterhub/jupyterhub jupyterhub
 ```
 
 If you want to run docker on a computer that has a public IP then you should (as in MUST) **secure it with ssl** by adding ssl options to your docker configuration or using a **ssl enabled proxy**.
@@ -36,8 +36,10 @@ and in the end add it back
 sudo iptables -A FORWARD -j REJECT --reject-with icmp-host-prohibited
 ```
 
-Now the global rejecting rule is after the port 80 rule so it does not apply on port 80
-Allow all tcp connections on port 80
+Now the global rejecting rule is after the port 80 rule so it does not apply on port 80.
+
+
+Also allow all tcp connections on port 80 in Ubuntu's firewall
 ```
 sudo ufw allow 80/tcp
 ```
