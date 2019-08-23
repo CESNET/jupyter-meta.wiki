@@ -3,7 +3,7 @@ Manual
 https://ondrej-sika.cz/docker/instalace/
 ```
 
-For Ubuntu the Community edition (CE) is enough, no need to go Enterprise (EE)
+For our OpenStack and its users' needs the Community edition (CE) is enough, no need to go Enterprise (EE)
 ```
 https://docs.docker.com/install/linux/docker-ce/ubuntu/
 ```
