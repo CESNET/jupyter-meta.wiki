@@ -20,23 +20,23 @@ If you want to run docker on a computer that has a public IP then you should (as
 Opening up the proper port on the server where the containers run and communicate with the outside world.
 
 Open port 80 in OpenStack
-`Project->Network->Security groups`. There should be one default security group if you followed the manual for creating OpenStack VMs properly, so click the right rule manageament button and add a HTTP rule.
+`Project->Network->Security groups`. There should be one `default` security group if you followed the manual for creating OpenStack VMs properly, so click the right rule management button and add a HTTP rule.
 
-Open port 80 in `iptables`
+If necessary (shouldn't be), open port 80 in `iptables`, but before that you must delete the previous rejecting rule to switch the order
+```
+sudo iptables -D FORWARD -j REJECT --reject-with icmp-host-prohibited
+```
+Now open incoming communication on port 80
 ```
 sudo iptables -A INPUT -p tcp -m state --state NEW -m tcp --dport 80 -j ACCEPT
 ```
 
-But before you must delete the previous rejecting rule
-```
-sudo iptables -D FORWARD -j REJECT --reject-with icmp-host-prohibited
-```
-
-and in the end add it back
+and in the end add it back 
 ```
 sudo iptables -A FORWARD -j REJECT --reject-with icmp-host-prohibited
 ```
 
+Now the global rejecting rule is after the port 80 rule so it does not apply on port 80
 Allow all tcp connections on port 80
 ```
 sudo ufw allow 80/tcp
