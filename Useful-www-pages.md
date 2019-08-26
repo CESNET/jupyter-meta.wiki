@@ -1,4 +1,4 @@
-Chat tool, create a semi-private chat room by editing the address tail
+Chat tool, create a semi-private chat room by editing the address tail `my_private_chat`
 
 https://tlk.io/my_private_chat
 
