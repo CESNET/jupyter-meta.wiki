@@ -3,7 +3,7 @@ Chat tool, create a semi-private chat room by editing the address tail `my_priva
 https://tlk.io/my_private_chat
 
 
-Learn X in Y minutes (quick programming language education
+Learn X in Y minutes (quick programming language education)
 
 https://learnxinyminutes.com/
 
