@@ -47,7 +47,7 @@ Others
 
 [Saving git credentials](Saving-git-credentials)
 
-[Useful-pages](useful-www-pages)
+[Useful pages](Useful-www-pages)
 
 Markdown Formatting Example
 =========
