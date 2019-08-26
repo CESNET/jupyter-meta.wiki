@@ -1,3 +1,14 @@
 Chat tool, create a semi-private chat room by editing the address tail
+```
+https://tlk.io/my_private_chat
+```
 
-www.tlk.io/my_private_chat
+Learn X in Y minutes (quick programming language education
+
+https://learnxinyminutes.com/
+
+
+Consortium of big players around Kubernetes and other languages
+
+https://www.cncf.io/
+
