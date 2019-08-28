@@ -13,7 +13,7 @@ kubectl run jupyterhub --image=jupyterhub/jupyterhub:latest --port=8000
 kubectl get deployments
 kubectl proxy
 kubectl get pods
-curl http://localhost:8001/api/v1/namespaces/default/pods/jupyterhub-example-77cbdffc76-fghwz/proxy/
+curl http://localhost:8001/api/v1/namespaces/default/pods/jupyterhub-c87496f8d-cx5zc/proxy/
 ```
 
 
