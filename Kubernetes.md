@@ -162,6 +162,8 @@ spec:
 
 Source pages
 ------------
+https://kubernetes.io/docs/tutorials/kubernetes-basics/
+
 https://zero-to-jupyterhub.readthedocs.io/en/latest/
 
 https://tsi-ccdoc.readthedocs.io/en/master/
