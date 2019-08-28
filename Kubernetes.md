@@ -3,6 +3,20 @@ This page describes how to use Jupyterhub with Kubernetes.
 
 Minikube
 --------
+```
+minikube start
+kubectl cluster-info
+kubectl get nodes
+```
+```
+kubectl run jupyterhub --image=jupyterhub/jupyterhub:latest --port=8000
+kubectl get deployments
+kubectl proxy
+kubectl get pods
+curl http://localhost:8001/api/v1/namespaces/default/pods/jupyterhub-example-77cbdffc76-fghwz/proxy/
+```
+
+
 Simple deyployment .yml
 
 ```
