@@ -17,7 +17,7 @@ curl http://localhost:8001/api/v1/namespaces/default/pods/jupyterhub-c87496f8d-c
 ```
 
 
-Simple deyployment .yml
+Simple deyployment .yml of jupyter nootebook (the basic template)
 
 ```
 apiVersion: apps/v1
