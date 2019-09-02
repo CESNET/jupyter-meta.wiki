@@ -36,6 +36,8 @@ kubectl get pods
 curl http://localhost:8001/api/v1/namespaces/default/pods/jupyterhub-c87496f8d-cx5zc/proxy/
 ```
 
+Deployments using YAML files
+------------------------------
 
 Simple deyployment .yml of jupyter nootebook (the basic template)
 
@@ -68,7 +70,7 @@ Apply
 kubectl apply -f jupyter.yaml --namespace jupyter
 ```
 
-Logs with UI token
+Logs with UI token (replace the _jupyter-notebook-57757bf84d-rwl7m_ with the actual name)
 ```
 kubectl logs -n jupyter jupyter-notebook-57757bf84d-rwl7m
 ```
@@ -77,6 +79,8 @@ Test on localhost
 ```
 kubectl port-forward jupyter-notebook-57757bf84d-rwl7m 80:80 -n jupyter
 ```
+
+The same notebook running exposed locally on a high `nodeport`, so that port forwarding is not necessary
 ```
 apiVersion: apps/v1
 kind: Deployment
@@ -184,13 +188,14 @@ Source pages
 ------------
 https://kubernetes.io/docs/tutorials/kubernetes-basics/
 
+https://cwienczek.com/2018/05/jupyter-on-kubernetes-the-easy-way/
+
 https://zero-to-jupyterhub.readthedocs.io/en/latest/
 
 https://tsi-ccdoc.readthedocs.io/en/master/
 
 https://developers.caffeina.com/a-kubernetes-cluster-on-virtualbox-20d64666a678
 
-https://cwienczek.com/2018/05/jupyter-on-kubernetes-the-easy-way/
 
 Slack message
 -------------
