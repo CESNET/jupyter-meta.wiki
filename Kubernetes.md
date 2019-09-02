@@ -1,18 +1,38 @@
 This page describes how to use Jupyterhub with Kubernetes.
 
-
+**Minikube** is a simple way to try and learn kubernetes. The main handicap of minikube is that it does not support multi-node clusters, only single-node, so it is mainly used on a local personal computer or server, which runs your applications in containers and you can access them via an internet connection on proper ports, instead of burning your laptop trying to run them locally.
+ 
 Minikube
 --------
+Start basic minikube and do a basic check of the cluster
 ```
 minikube start
 kubectl cluster-info
 kubectl get nodes
 ```
+
+Start jupyterhub from the official docker hub repository (https://hub.docker.com/r/jupyterhub/jupyterhub/dockerfile) running on port 8000
 ```
 kubectl run jupyterhub --image=jupyterhub/jupyterhub:latest --port=8000
+```
+
+Check if it started and runs properly
+```
 kubectl get deployments
-kubectl proxy
+```
+
+To set up a communication into localhost and the Kubernetes container, start proxy in another terminal or in background
+```
+kubectl proxy &
+```
+
+Get the name of the jupyterhub pod...
+```
 kubectl get pods
+```
+
+...and check with curl if it runs properly (replace _jupyterhub-c87496f8d-cx5zc_ with the actual name of the pod)
+```
 curl http://localhost:8001/api/v1/namespaces/default/pods/jupyterhub-c87496f8d-cx5zc/proxy/
 ```
 
