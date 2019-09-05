@@ -105,3 +105,7 @@ Verify
 sudo systemctl status kubelet
 kubectl get nodes
 ```
+
+Source pages
+============
+https://github.com/kelseyhightower/intro-to-kubernetes-workshop/blob/master/labs/install-and-configure-kubelet.md
