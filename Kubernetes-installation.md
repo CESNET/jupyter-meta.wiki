@@ -41,6 +41,8 @@ source <(helm completion bash)
 
 Kubeadm installation for multi-node clusters and their setup
 ---------------------------------------
+note: to prevent any network communication errors, turn off ubuntu's firewall `sudo ufw disable` and for any network communication open the proper ports in OpenStack's network interface - within Security group for between-nodes communication (port 6443) and CIDR for outside internet world communication (ports 22,80)
+
 **Prepare necessary tools** (run on all nodes/instances)
 
 Change to root
@@ -115,7 +117,60 @@ as root:
 kubeadm join 192.168.15.80:6443 --token alpia1.8cjc1yfv5ezganq7 --discovery-token-ca-cert-hash sha256:3f2da2fa1967b8e974b9097fcdd15c66e0d136db5b1f08b3db7fe45c3e2b790b
 ```
 
+Change to regular user
 
+```
+exit
+```
+
+Copy kubectl config
+
+```
+mkdir -p $HOME/.kube
+sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
+sudo chown $(id -u):$(id -g) $HOME/.kube/config
+```
+
+Install network plugin (Calico)
+
+```
+kubectl apply -f https://docs.projectcalico.org/v3.3/getting-started/kubernetes/installation/hosted/rbac-kdd.yaml
+kubectl apply -f https://docs.projectcalico.org/v3.3/getting-started/kubernetes/installation/hosted/kubernetes-datastore/calico-networking/1.7/calico.yaml
+```
+
+Taint the master node for allowing deployment
+
+```
+kubectl taint nodes --all node-role.kubernetes.io/master-
+```
+
+Now let’s try with kubectl
+
+```
+kubectl get nodes
+NAME        STATUS   ROLES    AGE   VERSION
+master      Ready    master   15s   v1.15.3
+```
+
+Run on worker nodes (copy the exact command from the previous `kubeadm init` output)
+```
+kubeadm join 192.168.15.80:6443 --token alpia1.8cjc1yfv5ezganq7 --discovery-token-ca-cert-hash sha256:3f2da2fa1967b8e974b9097fcdd15c66e0d136db5b1f08b3db7fe45c3e2b790b
+```
+
+Check on master node that the worker joined the cluster
+```
+kubectl get nodes
+NAME        STATUS   ROLES    AGE   VERSION
+master      Ready    master   47s   v1.15.3
+worker1     Ready    master   11s   v1.15.3
+```
+
+And deploy a pod
+
+kubectl run jupyterhub --image=jupyterhub/jupyterhub:latest --port=8000
+kubectl get pod
+NAME                     READY   STATUS    RESTARTS   AGE
+hello-5975cd9c9d-5pvsn   1/1     Running   0          120m
 
 Kubelet installation
 --------------------
