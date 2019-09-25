@@ -166,11 +166,49 @@ worker1     Ready    master   11s   v1.15.3
 ```
 
 And deploy a pod
-
+```
 kubectl run jupyterhub --image=jupyterhub/jupyterhub:latest --port=8000
-kubectl get pod
-NAME                     READY   STATUS    RESTARTS   AGE
-hello-5975cd9c9d-5pvsn   1/1     Running   0          120m
+kubectl get pods
+NAME                          READY   STATUS    RESTARTS   AGE
+jupyterhub-5975cd9c9d-5pvsn   1/1     Running   0          5m
+```
+
+Test the web service...
+```
+curl localhost:8000
+```
+
+...which results in error, because we have not the pod and the host machine
+```
+curl: (7) Failed to connect to localhost port 8000: Connection refused
+```
+
+So lets fix it, first expose the pod (Expose an application outside a Kubernetes cluster using a Service)
+```
+kubectl expose pod jupyterhub-5975cd9c9d-5pvsn --type=NodePort
+```
+
+Forward ports between the pod and the host machine (host_port:pod_port)
+```
+kubectl port-forward --address 0.0.0.0 jupyterhub-6557887db4-ndkxw 80:8000
+```
+
+Now the service is accessible
+```
+curl localhost:80
+curl 147.251.124.148:80
+```
+
+Useful commands
+```
+netstat -lntp
+kubectl delete --all all
+telnet localhost 80
+ps au
+kubectl get svc
+
+```
+
 
 Kubelet installation
 --------------------
@@ -244,4 +282,6 @@ kubectl get nodes
 
 Source pages
 ============
+https://medium.com/htc-research-engineering-blog/install-a-kubernetes-cluster-with-kubeadm-on-ubuntu-step-by-stepff-c118514bc5e0
+
 https://github.com/kelseyhightower/intro-to-kubernetes-workshop/blob/master/labs/install-and-configure-kubelet.md
