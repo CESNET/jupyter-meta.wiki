@@ -206,6 +206,7 @@ kubectl delete --all all
 telnet localhost 80
 ps au
 kubectl get svc
+kubectl describe pods ${POD_NAME}
 
 ```
 
