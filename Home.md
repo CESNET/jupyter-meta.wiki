@@ -8,7 +8,7 @@ Detailed description at https://cloud.gitlab-pages.ics.muni.cz/documentation/qui
 4. Associate Floating IP
 5. Connect via ssh to ```ubuntu@floating_ip```
 
-Installation
+Installation locally for testing
 =========
 [Prepare environment](Prepare-environment)
 
