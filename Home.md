@@ -18,7 +18,9 @@ Detailed description at https://cloud.gitlab-pages.ics.muni.cz/documentation/qui
 4. Associate Floating IP
 5. Connect via ssh to ```ubuntu@floating_ip``` using the created and assigned key pair
 
+It is also possible to use `Terraform` for spawning a virtual machine through a series of terminal commands.
 
+[Terraform](Terraform)
 
 Running Jupyterhub and Jupyter notebooks 
 =========
