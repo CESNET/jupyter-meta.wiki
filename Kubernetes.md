@@ -60,7 +60,7 @@ echo "c.Authenticator.admin_users = {'ubuntu', 'root', 'testuser'}" >>  jupyterh
 
 note: Create `jupyterhub_config.py` if none exists by running
 ```
-TODO
+jupyterhub --generate-config -f /etc/jupyterhub/jupyterhub_config.py
 ```
 
 Deployments using YAML files
