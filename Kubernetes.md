@@ -4,6 +4,11 @@ This page describes how to use Jupyterhub with Kubernetes.
  
 Minikube
 --------
+Install Virtualbox 
+```
+sudo apt install virtualbox-qt
+```
+
 Start basic minikube and do a basic check of the cluster
 ```
 minikube start
