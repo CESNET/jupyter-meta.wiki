@@ -3,7 +3,7 @@ Setting up OpenStack virtual machine
 Detailed description at https://cloud.gitlab-pages.ics.muni.cz/documentation/quick-start/ 
 
 1. Sign in to https://dashboard.cloud.muni.cz
-2. Create Key Pair, Update Security Group
+2. Create Key Pair, Update Security Group (ssh access at minimum)
 3. Create Virtual Machine Instance with image ```ubuntu-bionic-x86_64```
 4. Associate Floating IP
 5. Connect via ssh to ```ubuntu@floating_ip```
