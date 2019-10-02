@@ -1,3 +1,13 @@
+Installation locally for testing
+=========
+[Prepare environment](Prepare-environment)
+
+[Jupyterhub and Jupyter notebook](Jupyterhub-and-Jupyter-notebook)
+
+[Using Docker](Using-Docker)
+
+[Kubernetes](Kubernetes-installation)
+
 Setting up OpenStack virtual machine
 =========
 Detailed description at https://cloud.gitlab-pages.ics.muni.cz/documentation/quick-start/ 
@@ -8,15 +18,7 @@ Detailed description at https://cloud.gitlab-pages.ics.muni.cz/documentation/qui
 4. Associate Floating IP
 5. Connect via ssh to ```ubuntu@floating_ip``` using the created and assigned key pair
 
-Installation locally for testing
-=========
-[Prepare environment](Prepare-environment)
 
-[Jupyterhub and Jupyter notebook](Jupyterhub-and-Jupyter-notebook)
-
-[Using Docker](Using-Docker)
-
-[Kubernetes](Kubernetes-installation)
 
 Running Jupyterhub and Jupyter notebooks 
 =========
