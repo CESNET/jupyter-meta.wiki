@@ -41,6 +41,28 @@ kubectl get pods
 curl http://localhost:8001/api/v1/namespaces/default/pods/jupyterhub-c87496f8d-cx5zc/proxy/
 ```
 
+Add user to a pod for PAM authentication
+----------------------------------------
+Either add a line to a docker file...
+```
+RUN useradd -rm -d /home/testuser -s /bin/bash -g root -G sudo -u 1000 testuser -p "$(openssl passwd -1 testpassword)"
+```
+
+...or manually get bash terminal inside a running pod
+```
+kubectl exec -t -i jupyterhub-6557887db4-5mwvq bash
+```
+Now add user standardly
+```
+adduser testuser
+echo "c.Authenticator.admin_users = {'ubuntu', 'root', 'testuser'}" >>  jupyterhub_config.py
+```
+
+note: Create `jupyterhub_config.py` if none exists by running
+```
+TODO
+```
+
 Deployments using YAML files
 ------------------------------
 
