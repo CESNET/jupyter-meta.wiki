@@ -34,6 +34,8 @@ Running Jupyterhub and Jupyter notebooks
 
 [Kubernetes](Kubernetes)
 
+[Kubernetes with kubeadm](Kubernetes-with-Kubeadm)
+
 Docker and Kubernetes training (Aug 5th - 9th, 2019, Prague)
 =========
 
