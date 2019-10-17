@@ -158,6 +158,14 @@ curl localhost:80
 curl 147.251.124.148:80
 ```
 
+If you want to run a pod from your own docker file, first you need to build the image with docker (the docker file is in the `.` folder) using the host network (IMPORTANT in the OpenStack environment)
+```
+docker image build --network host -t jupyterhub_docker .
+```
+And to run build image on port 8000 (`--rm` cleans after exit, `-i -t` returns terminal inside the started container)
+```
+docker run --rm -it -p 8000:8000  jupyterhub_docker
+```
 Useful commands
 ```
 netstat -lntp
