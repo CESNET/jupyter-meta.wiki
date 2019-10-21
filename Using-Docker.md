@@ -165,6 +165,20 @@ LABEL org.jupyter.service="jupyterhub"
 
 CMD ["jupyterhub"]
 ```
+To use jupyter notebooks, you need to install them right after you install jupyterhub. Either with conda
+```
+conda install notebook 
+```
+and if you need jupyterlab
+```
+conda install jupyterlab
+```
+
+Instead of conda you can use apt or pip
+```
+apt install jupyter-notebook
+pip install notebook
+```
 
 Source pages
 ------------
