@@ -165,7 +165,7 @@ LABEL org.jupyter.service="jupyterhub"
 
 CMD ["jupyterhub"]
 ```
-To use jupyter notebooks, you need to install them right after you install jupyterhub. Either with conda
+To use a basic jupyter notebook with python 3 core, you need to install them right after you install jupyterhub. Either with conda
 ```
 conda install notebook 
 ```
