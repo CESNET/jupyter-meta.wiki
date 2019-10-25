@@ -3,6 +3,11 @@ Server IP
 147.251.124.148
 ```
 
+Jupyterhub wirh Python3 notebooks
+```
+147.251.124.148:8080
+```
+
 Connection via ssh
 ```
 ssh -i .ssh/jupyter-key ubuntu@147.251.124.148
