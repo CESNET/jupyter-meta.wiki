@@ -5,7 +5,7 @@ Server IP
 
 Connection via ssh
 ```
-ssh /i .ssh/jupyter-key ubuntu@147.251.124.148
+ssh -i .ssh/jupyter-key ubuntu@147.251.124.148
 ```
 
 jupyter-key
