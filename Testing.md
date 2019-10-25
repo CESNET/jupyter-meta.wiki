@@ -91,3 +91,7 @@ c.JupyterHub.authenticator_class = KerberosPAMAuthenticator
 ```
 chmod 600 jupyter-key
 ```
+
+Sources
+-------------
+https://github.com/minrk/pamela/blob/master/pamela.py
