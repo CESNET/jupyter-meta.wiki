@@ -157,6 +157,14 @@ Now the service is accessible
 curl localhost:80
 curl 147.251.124.148:80
 ```
+To delete the pod, run
+```
+kubectl get deployments --all-namespaces
+```
+and delete it by
+```
+kubectl delete -n NAMESPACE deployment DEPLOYMENT
+```
 
 If you want to run a pod from your own docker file, first you need to build the image with docker (the docker file is in the `.` folder) using the host network (IMPORTANT in the OpenStack environment)
 ```
