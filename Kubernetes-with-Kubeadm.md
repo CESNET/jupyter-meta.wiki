@@ -165,6 +165,14 @@ and delete it by
 ```
 kubectl delete -n NAMESPACE deployment DEPLOYMENT
 ```
+To delete a certain Jupyter notebook kernel, run
+```
+jupyter kernelspec list
+```
+and
+```
+jupyter kernelspec uninstall unwanted-kernel
+```
 
 If you want to run a pod from your own docker file, first you need to build the image with docker (the docker file is in the `.` folder) using the host network (IMPORTANT in the OpenStack environment)
 ```
