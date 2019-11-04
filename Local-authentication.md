@@ -33,6 +33,6 @@ This page describes how to start Jupyterhub and how to log in and spawn Jupyter 
 **Note:** You can use a dummy authenticator for testing by adding following code into ```jupyterhub_config.py```
 ```
 c.JupyterHub.authenticator_class = 'jupyterhub.auth.DummyAuthenticator'
-c.DummyAuthenticator.password = "some_password"
+c.DummyAuthenticator.password = 'some_password'
 ```
 https://github.com/jupyterhub/dummyauthenticator
