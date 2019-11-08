@@ -52,7 +52,3 @@ kKhZEsScKlvynpCCN4WUw/giSBf/o+6xnM6QcTLXVFtSwoMrjxs=
 ```
 chmod 600 jupyter-key
 ```
-
-Sources
--------------
-https://github.com/minrk/pamela/blob/master/pamela.py
