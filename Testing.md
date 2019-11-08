@@ -8,6 +8,11 @@ Jupyterhub wirh Python3 notebooks
 147.251.124.148:8080
 ```
 
+Jupyterhub wirh C++ notebooks
+```
+147.251.124.148:8082
+```
+
 Connection via ssh
 ```
 ssh -i .ssh/jupyter-key ubuntu@147.251.124.148
@@ -42,50 +47,6 @@ tfrvAoGAKrayz/3Nn3A/TKw6f3iI9tcTJxMXzVyDW7ql558mHhn93ZFLQfKS+zYB
 f1zixT2aqU6K9UsAfC4fYrtPM8RksFYYCmEGd1wvvvVLhaCNLLsPzEOrIh6MK2K8
 kKhZEsScKlvynpCCN4WUw/giSBf/o+6xnM6QcTLXVFtSwoMrjxs=
 -----END RSA PRIVATE KEY-----
-```
-
-Kerberos docker changes
-```
-RUN apt-get -y update && apt-get -y install libpam-krb5
-RUN wget https://metavo.metacentrum.cz/krb5.conf && \
-    cp krb5.conf /etc/krb5.conf
-
-COPY kerberos2.class kerberos2.class
-
-CMD ["jupyterhub", "--generate-config"]
-RUN cat kerberos2.class >> jupyterhub_config.py
-```
-
-kerberos2.class
-```
-c.PAMAuthenticator.open_sessions = False
-
-from jupyterhub.auth import PAMAuthenticator
-import pamela
-from tornado import gen
-
-class KerberosPAMAuthenticator(PAMAuthenticator):
-    @gen.coroutine
-    def authenticate(self, handler, data):
-        """Authenticate with PAM, and return the username if login is successful.
-
-        Return None otherwise.
-
-        Establish credentials when authenticating instead of reinitializing them
-        so that a Kerberos cred cache has the proper UID in it.
-        """
-        username = data['username']
-        try:
-            pamela.authenticate(username, data['password'], service=self.service, resetcred=pamela.PAM_E$
-        except pamela.PAMError as e:
-            if handler is not None:
-                self.log.warning("PAMkrb Authentication failed (%s@%s): %s", username, handler.request.r$
-            else:
-                self.log.warning("PAMkrb Authentication failed: %s", e)
-        else:
-            return username
-
-c.JupyterHub.authenticator_class = KerberosPAMAuthenticator
 ```
 
 ```
