@@ -5,12 +5,12 @@ Server IP
 
 Jupyterhub wirh Python3 notebooks
 ```
-147.251.124.148:8080
+147.251.124.148:8000
 ```
 
 Jupyterhub wirh C++ notebooks
 ```
-147.251.124.148:8082
+147.251.124.148:8002
 ```
 
 Connection via ssh
