@@ -52,3 +52,4 @@ kKhZEsScKlvynpCCN4WUw/giSBf/o+6xnM6QcTLXVFtSwoMrjxs=
 ```
 chmod 600 jupyter-key
 ```
+DNS masters@cesnet.cz
