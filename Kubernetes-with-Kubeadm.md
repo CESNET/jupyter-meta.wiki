@@ -100,6 +100,11 @@ kubectl apply -f https://docs.projectcalico.org/v3.3/getting-started/kubernetes/
 ```
 kubectl apply -f https://raw.githubusercontent.com/coreos/flannel/master/Documentation/kube-flannel.yml
 ```
+or choose more appropriate at
+```
+https://kubernetes.io/docs/concepts/cluster-administration/addons/
+```
+
 Taint the master node for allowing deployment
 
 ```
