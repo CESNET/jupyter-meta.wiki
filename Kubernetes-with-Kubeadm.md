@@ -4,7 +4,7 @@ note: to prevent any network communication errors, turn off ubuntu's firewall `s
 
 **Prepare necessary tools** (run on all nodes/instances)
 
-Change to root
+Change to root 
 
 ```sudo su```
 
@@ -64,6 +64,7 @@ After a while, you will get following output
 ```
 Your Kubernetes master has initialized successfully!To start using your cluster, you need to run the following as a regular user:
 
+
   mkdir -p $HOME/.kube
   sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
   sudo chown $(id -u):$(id -g) $HOME/.kube/config
@@ -77,7 +78,7 @@ kubeadm join 192.168.15.80:6443 --token alpia1.8cjc1yfv5ezganq7 --discovery-toke
 ```
 
 Change to regular user
-
+(careful about sudo/regular user or an error **Unable to connect to the server: x509: certificate signed by unknown authority (possibly because of "crypto/rsa: verification error" while trying to verify candidate authority certificate "kubernetes")** occures)
 ```
 exit
 ```
