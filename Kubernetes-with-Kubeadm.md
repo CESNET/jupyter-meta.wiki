@@ -57,7 +57,7 @@ apt-get update && apt-get install -y kubelet kubeadm kubectl docker.io
 
 run on master node
 
-```kubeadm init --pod-network-cidr=192.168.0.0/16```
+```kubeadm init --pod-network-cidr=10.244.0.0/16```
 
 After a while, you will get following output
 
@@ -74,7 +74,7 @@ Run "kubectl apply -f [podnetwork].yaml" with one of the options listed at:
   https://kubernetes.io/docs/concepts/cluster-administration/addons/You can now join any number of machines by running the following on each node
 as root:
 
-kubeadm join 192.168.15.80:6443 --token alpia1.8cjc1yfv5ezganq7 --discovery-token-ca-cert-hash sha256:3f2da2fa1967b8e974b9097fcdd15c66e0d136db5b1f08b3db7fe45c3e2b790b
+kubeadm join 10.244.15.80:6443 --token alpia1.8cjc1yfv5ezganq7 --discovery-token-ca-cert-hash sha256:3f2da2fa1967b8e974b9097fcdd15c66e0d136db5b1f08b3db7fe45c3e2b790b
 ```
 
 Change to regular user
@@ -97,9 +97,22 @@ Install network plugin (Calico) - **These now seem to leave the nodes in a "notR
 kubectl apply -f https://docs.projectcalico.org/v3.3/getting-started/kubernetes/installation/hosted/rbac-kdd.yaml
 kubectl apply -f https://docs.projectcalico.org/v3.3/getting-started/kubernetes/installation/hosted/kubernetes-datastore/calico-networking/1.7/calico.yaml
 ```
-**Fix:**
+**Fix:** (this ```kube-flannel.yml``` is critical for the DNS to work properly in the pod, sometimes after running ```kubectl get pods --all-namespaces``` you have to wait a minute for coredns pods to be created or return from a pending state)
 ```
 kubectl apply -f https://raw.githubusercontent.com/coreos/flannel/master/Documentation/kube-flannel.yml
+
+Output:
+podsecuritypolicy.policy/psp.flannel.unprivileged created
+clusterrole.rbac.authorization.k8s.io/flannel created
+clusterrolebinding.rbac.authorization.k8s.io/flannel created
+serviceaccount/flannel created
+configmap/kube-flannel-cfg created
+daemonset.apps/kube-flannel-ds-amd64 created
+daemonset.apps/kube-flannel-ds-arm64 created
+daemonset.apps/kube-flannel-ds-arm created
+daemonset.apps/kube-flannel-ds-ppc64le created
+daemonset.apps/kube-flannel-ds-s390x created
+
 ```
 or choose more appropriate at
 ```
@@ -118,6 +131,22 @@ Now let’s try with kubectl
 kubectl get nodes
 NAME        STATUS   ROLES    AGE   VERSION
 master      Ready    master   15s   v1.15.3
+```
+
+```
+kubectl get pods --all-namespaces
+NAMESPACE     NAME                                      READY   STATUS    RESTARTS   AGE
+default       jupyterhubdockercppkrb-69d59cdf5b-9tp27   1/1     Running   0          9m57s
+kube-system   coredns-6955765f44-fzhpk                  1/1     Running   0          20m
+kube-system   coredns-6955765f44-wsjh7                  1/1     Running   0          20m
+kube-system   etcd-jupyter-master                       1/1     Running   0          21m
+kube-system   kube-apiserver-jupyter-master             1/1     Running   0          21m
+kube-system   kube-controller-manager-jupyter-master    1/1     Running   0          21m
+kube-system   kube-flannel-ds-amd64-8gt29               1/1     Running   0          17m
+kube-system   kube-proxy-fwlxq                          1/1     Running   0          20m
+kube-system   kube-scheduler-jupyter-master             1/1     Running   0          21m
+
+
 ```
 
 Run on worker nodes (copy the exact command from the previous `kubeadm init` output)
@@ -275,6 +304,8 @@ kubectl get nodes
 
 Source pages
 ============
+https://stackoverflow.com/questions/52609257/coredns-in-pending-state-in-kubernetes-cluster
+
 https://medium.com/htc-research-engineering-blog/install-a-kubernetes-cluster-with-kubeadm-on-ubuntu-step-by-stepff-c118514bc5e0
 
 https://github.com/kelseyhightower/intro-to-kubernetes-workshop/blob/master/labs/install-and-configure-kubelet.md
