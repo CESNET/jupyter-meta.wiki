@@ -38,6 +38,10 @@ Running Jupyterhub and Jupyter notebooks
 
 [Testing](Testing)
 
+[Using personal notebook](Using-personal-notebook)
+
+[Running docker on gpu](Running-docker-on-gpu)
+
 Docker and Kubernetes training (Aug 5th - 9th, 2019, Prague)
 =========
 
