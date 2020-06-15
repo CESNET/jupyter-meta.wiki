@@ -22,6 +22,10 @@ It is also possible to use `Terraform` for spawning a virtual machine through a 
 
 Running Jupyterhub and Jupyter notebooks 
 =========
+**Primary cluster node:** ```jupyter.cloud.metacentrum.cz```
+
+**Jupyterhub webserver:** ```https://jupyter.cloud.metacentrum.cz``` (standard port 443)
+
 [Basic usage](Basic-usage)
 
 [Local authentication](Local-authentication)
