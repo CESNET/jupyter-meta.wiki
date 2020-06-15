@@ -1,5 +1,5 @@
 How to use personal docker image by its user
-=================================================
+--------------------------------------------
 in config.yaml add
 
 ```
