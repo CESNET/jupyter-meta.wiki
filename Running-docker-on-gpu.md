@@ -37,3 +37,7 @@ qsub -l select=1 -l walltime=24:00:00 -- /usr/bin/singularity exec -B /path/to/s
 ```
 
 The ```-B /path/to/script:/home/username/script.sh``` option will bind the host directory (```/path/to/script```) to container directory (in this example ```/home/username```). Without this option, the container will automatically bind to itself host directories on computational node where the job is run and the script may not be found. 
+
+Using VNC for interactive graphic sessions
+-------------------------------------------
+https://wiki.metacentrum.cz/wiki/Remote_desktop
