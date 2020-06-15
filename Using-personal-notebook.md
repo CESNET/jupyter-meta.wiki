@@ -2,7 +2,7 @@ How to use personal docker image by its user
 =================================================
 in config.yaml add
 
-'''
+```
 singleuser:
   image:
     name: <image> (example: elyra/nb2kg)
@@ -16,10 +16,10 @@ singleuser:
     KERNEL_USERNAME: jovyan
     KG_REQUEST_TIMEOUT: 60
 
-'''
+```
 
 Limits for each user
-'''
+```
 singleuser:
   cpu:
     limit: 1
@@ -29,5 +29,5 @@ singleuser:
     guarantee: 512M
   storage:
     type: none
-'''
+```
 
