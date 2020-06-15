@@ -40,4 +40,24 @@ The ```-B /path/to/script:/home/username/script.sh``` option will bind the host 
 
 Using VNC for interactive graphic sessions
 -------------------------------------------
-https://wiki.metacentrum.cz/wiki/Remote_desktop
+Complex manual at https://wiki.metacentrum.cz/wiki/Remote_desktop
+
+**Tunneling through ssh**
+
+```
+ssh user@skirit.ics.muni.cz
+user@skirit:~$  qsub -I -l select=1:ncpus=1:mem=4gb:scratch_local=10gb -l walltime=0:15:00
+qsub: waiting for job 1084695.meta-pbs.metacentrum.cz to start
+qsub: job 1084695.meta-pbs.metacentrum.cz ready
+(STRETCH)user@nympha12:~$ module add gui
+(STRETCH)user@nympha12:~$ gui start --ssh
+Your VNC session has been started.
+The connection details are as follows:
+  Remote Host : localhost
+  Port        : 11700
+  Use SSH tun.: yes
+  SSH Server  : nympha12.meta.zcu.cz
+  SSH User    : user
+  VNC Password: dh4RTpgS
+  Display     : :20
+```
