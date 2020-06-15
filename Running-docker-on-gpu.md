@@ -61,3 +61,5 @@ The connection details are as follows:
   VNC Password: dh4RTpgS
   Display     : :20
 ```
+
+To access the session through VNC client, you'll need the port (here 11700), SSH server name (here nympha12.meta.zcu.cz), username and VNC password (here dh4RTpgS).
