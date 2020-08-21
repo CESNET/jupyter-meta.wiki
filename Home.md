@@ -24,7 +24,7 @@ Running Jupyterhub and Jupyter notebooks
 =========
 **Primary cluster node:** ```jupyter.cloud.metacentrum.cz```
 
-**Jupyterhub webserver:** ```https://jupyter.cloud.metacentrum.cz``` (standard port 443)
+**Jupyterhub webserver:** ```https://jupyter.cloud.metacentrum.cz``` (cloud cluster - port 443, PBS spawner 8443)
 
 [Basic usage](Basic-usage)
 
@@ -33,6 +33,8 @@ Running Jupyterhub and Jupyter notebooks
 [SSL authentication](SSL-authentication)
 
 [Kerberos authentication](Kerberos-authentication)
+
+[PBS spawner](pbs-spawner)
 
 [Spawners](Spawners)
 
