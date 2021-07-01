@@ -148,6 +148,15 @@ kube-system   kube-scheduler-jupyter-master             1/1     Running   0     
 
 
 ```
+If the coredns-... nodes and other nodes you try to create end up in a `Container creating` state, and their kubectl description output is similar to `...failed to set up sandbox container...networkPlugin cni failed to set up pod...open /run/flannel/subnet.env: no such file or directory`, the fix was to create the `/run/flannel/subnet.env` file on the host with following content:
+
+```
+FLANNEL_NETWORK=10.244.0.0/16
+FLANNEL_SUBNET=10.244.0.1/24
+FLANNEL_MTU=1422
+FLANNEL_IPMASQ=true
+```
+
 
 Run on worker nodes (copy the exact command from the previous `kubeadm init` output)
 ```
